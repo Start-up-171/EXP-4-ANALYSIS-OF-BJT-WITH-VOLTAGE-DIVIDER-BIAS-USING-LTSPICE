@@ -1,4 +1,4 @@
-# EXP-4-ANALYSIS-OF-BJT-WITH-VOLTAGE-DIVIDER-BIAS-USING-LTSPICE
+<img width="1849" height="1027" alt="exp 4 result res 4" src="https://github.com/user-attachments/assets/563c1351-e648-449f-91cb-c359ca6f04b0" /># EXP-4-ANALYSIS-OF-BJT-WITH-VOLTAGE-DIVIDER-BIAS-USING-LTSPICE
 Aim: To design and simulate the BJT with voltage divider bias using LTspice.
 Components Required: PC with LTspice software.
 Procedure:
@@ -21,16 +21,12 @@ S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
 8								
 9								
 10								
-
-
 Simulation Results :
+<img width="1849" height="1021" alt="exp 4 resutl res 1" src="https://github.com/user-attachments/assets/e6c4b775-610f-484f-9414-d555a9648e9a" />
 
+<img width="1849" height="1030" alt="exp 4 result res 2" src="https://github.com/user-attachments/assets/660f378f-d692-4127-918a-f30833723871" />
 
+<img width="1845" height="1032" alt="exp 4 result res 3" src="https://github.com/user-attachments/assets/0cb5d2d2-8d47-442c-a079-4e1bc6788176" />
 
-Calculated / Verified Values:
-Quantity	Expression	Value
-Voltage across collector-emitter	VCE = VC − VE	
-Base current	IB	
-Collector current	IC	
-Current gain	β = IC / IB	
-Result: Thus, the BJT with voltage divider bias was designed using LTspice and the output was simulated and observed.
+<img width="1849" height="1027" alt="exp 4 result res 4" src="https://github.com/user-attachments/assets/5d723c3b-3a9d-4a5d-877a-17eabe4a58f1" />
+
